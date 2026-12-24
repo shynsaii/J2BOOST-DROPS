@@ -107,14 +107,14 @@
     const message = document.getElementById('customer-message').value.trim();
     const total = ids.reduce((sum,id) => sum + PACKS[id].price * cart[id], 0);
     const body = [
-      'Bonjour ETS, je souhaite commander :',
+      'Bonjour Shynsai, je souhaite commander :',
       ...ids.map(id => `- ${PACKS[id].qty} caisses × ${cart[id]} : ${euro(PACKS[id].price * cart[id])}`),
       `Total : ${euro(total)}`,
       `Contact (${method}) : ${contact}`,
       `Message : ${message || 'Aucun'}`
     ].join('\n');
-    if (feedback) feedback.textContent = 'Ton application e-mail va s’ouvrir. La demande reste à confirmer avec ETS.';
+    if (feedback) feedback.textContent = 'Ton application e-mail va s’ouvrir. La demande reste à confirmer avec Shynsai.';
     window.location.href = 'mailto:evanthpro1@gmail.com?subject=' +
-      encodeURIComponent('Demande de commande ETS DROPS') + '&body=' + encodeURIComponent(body);
+      encodeURIComponent('Demande de commande Shynsai DROPS') + '&body=' + encodeURIComponent(body);
   });
 })();
