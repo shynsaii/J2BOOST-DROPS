@@ -36,14 +36,15 @@
     $('start-summary').textContent=ranks[sr].name+' · Div. '+sd;
     $('target-summary').textContent=ranks[tr].name+' · Div. '+td;
     $('price-note').textContent=valid?(ranks[tr].goalOnly?'Titre GC1 et 10 victoires inclus automatiquement.':'Tarif calculé selon les divisions restantes.'):'Choisis un objectif plus élevé pour obtenir ton devis.';
-    $('order-boost').disabled=!valid||price<=0;
+    $('order-boost').disabled=!valid||price<=0||!$('reward-confirm').checked;
     window.ETSBoost={getConfig:()=>({start:{rank:ranks[sr].name,division:sd},target:{rank:ranks[tr].name,division:td},divisions:pos(tr,td)-pos(sr,sd),priceCents:price,gcTitleIncluded:ranks[tr].goalOnly})};
   };
   startRank.addEventListener('change',calculate);startDiv.addEventListener('change',calculate);targetRank.addEventListener('change',sync);targetDiv.addEventListener('change',calculate);
+  $('reward-confirm').addEventListener('change',calculate);
   $('order-boost').addEventListener('click',()=>{
     const c=window.ETSBoost.getConfig();
     const subject='Demande de boosting ETS — '+c.start.rank+' Div. '+c.start.division+' vers '+c.target.rank+' Div. '+c.target.division;
-    const body='Bonjour ETS,\n\nJe souhaite demander ce boosting :\nDépart : '+c.start.rank+' Division '+c.start.division+'\nObjectif : '+c.target.rank+' Division '+c.target.division+'\nProgression : '+c.divisions+' divisions\nPrix estimé : '+euro(c.priceCents)+'\nTitre GC et 10 victoires inclus : '+(c.gcTitleIncluded?'Oui':'Non')+'\n\nMerci de me confirmer les disponibilités et les modalités.';
+    const body='Bonjour ETS,\n\nJe souhaite demander ce boosting :\nDépart : '+c.start.rank+' Division '+c.start.division+'\nObjectif : '+c.target.rank+' Division '+c.target.division+'\nProgression : '+c.divisions+' divisions\nPrix estimé : '+euro(c.priceCents)+'\nTitre GC et 10 victoires inclus : '+(c.gcTitleIncluded?'Oui':'Non')+'\n10 victoires de récompense au rang actuel déjà effectuées : Oui\n\nMerci de me confirmer les disponibilités et les modalités.';
     window.location.href='mailto:evanthpro1@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
   calculate();
