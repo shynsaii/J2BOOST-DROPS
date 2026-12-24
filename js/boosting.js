@@ -43,8 +43,8 @@
   $('reward-confirm').addEventListener('change',calculate);
   $('order-boost').addEventListener('click',()=>{
     const c=window.ETSBoost.getConfig();
-    const subject='Demande de boosting ETS — '+c.start.rank+' Div. '+c.start.division+' vers '+c.target.rank+' Div. '+c.target.division;
-    const body='Bonjour ETS,\n\nJe souhaite demander ce boosting :\nDépart : '+c.start.rank+' Division '+c.start.division+'\nObjectif : '+c.target.rank+' Division '+c.target.division+'\nProgression : '+c.divisions+' divisions\nPrix estimé : '+euro(c.priceCents)+'\nTitre GC et 10 victoires inclus : '+(c.gcTitleIncluded?'Oui':'Non')+'\n10 victoires de récompense au rang actuel déjà effectuées : Oui\n\nMerci de me confirmer les disponibilités et les modalités.';
+    const subject='Demande de boosting Shynsai — '+c.start.rank+' Div. '+c.start.division+' vers '+c.target.rank+' Div. '+c.target.division;
+    const body='Bonjour Shynsai,\n\nJe souhaite demander ce boosting :\nDépart : '+c.start.rank+' Division '+c.start.division+'\nObjectif : '+c.target.rank+' Division '+c.target.division+'\nProgression : '+c.divisions+' divisions\nPrix estimé : '+euro(c.priceCents)+'\nTitre GC et 10 victoires inclus : '+(c.gcTitleIncluded?'Oui':'Non')+'\n10 victoires de récompense au rang actuel déjà effectuées : Oui\n\nMerci de me confirmer les disponibilités et les modalités.';
     window.location.href='mailto:evanthpro1@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
   calculate();
