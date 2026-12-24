@@ -9,3 +9,5 @@
 .cart-controls .cart-remove{width:auto;padding:0 9px;color:#ffb0b8;font-size:.74rem}
 .order-form button:disabled{opacity:.45;cursor:not-allowed}
 @media(max-width:520px){.cart-line-managed{gap:8px}.cart-line-managed>strong{font-size:.86rem;white-space:nowrap}.cart-controls{gap:5px}}
+
+.reward-confirm{display:flex;align-items:flex-start;gap:11px;margin:18px 0 14px;padding:13px;border:1px solid rgba(151,173,221,.2);border-radius:12px;background:rgba(7,13,27,.35);cursor:pointer}.reward-confirm input{flex:0 0 auto;width:18px;height:18px;margin:2px 0 0;accent-color:#69e0df}.reward-confirm span{display:grid;gap:6px}.reward-confirm strong{font-size:.78rem;line-height:1.45;color:#bdc9df}.reward-confirm small{font-size:.7rem;line-height:1.5;color:#8f9db8}
