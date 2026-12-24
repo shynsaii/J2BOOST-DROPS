@@ -152,3 +152,149 @@ body{background:#f1f0e9;color:#17191d;background-image:none}
  .page-hero{padding:55px 0 30px}
  .calculator-card,.price-card{padding:20px}
 }
+
+
+/* SHYN — VISUAL SYSTEM 03 / NIGHT SHIFT
+   Direction: premium Rocket League garage, editorial typography, acid-lime signal.
+   No gradients, glass effects or generic SaaS panels. */
+:root{
+ --bg:#111411;--panel:#1a201a;--panel2:#222a22;--line:#394238;
+ --text:#f0f2e9;--muted:#a3ad9e;--blue:#c7f36b;--cyan:#c7f36b;--violet:#c7f36b;
+ --font:"DM Sans",sans-serif;--display:"Space Grotesk",sans-serif;--radius:3px
+}
+html{background:var(--bg)}
+body{background:#111411;color:#f0f2e9}
+.site-header{height:74px;background:#111411;border-bottom:1px solid #343c32;backdrop-filter:none}
+.brand{font-size:1.45rem;letter-spacing:-.08em}
+.brand-mark{width:34px;height:34px;border-radius:2px;background:#c7f36b;color:#111411;font-weight:700}
+.brand-muted{color:#c7f36b}
+.nav a{color:#a3ad9e;font-weight:600}
+.nav a.active,.nav a:hover{color:#f0f2e9}
+.header-cta{border:1px solid #c7f36b;border-radius:2px;background:#c7f36b;color:#111411;padding:11px 16px}
+.header-cta span{color:#111411}
+.eyebrow{color:#c7f36b;letter-spacing:.18em;font-size:.68rem}
+.pulse{background:#c7f36b;box-shadow:0 0 0 4px rgba(199,243,107,.13)}
+.hero{min-height:620px;padding-block:76px;grid-template-columns:1.04fr .96fr;gap:42px}
+.hero h1{font-size:clamp(3.7rem,7.3vw,6.6rem);line-height:.91;letter-spacing:-.095em;text-transform:uppercase}
+.hero h1 span,.page-hero h1 span,.checkout-wrap h1 span{color:#c7f36b;background:none}
+.hero-lead{color:#b4bdb0;max-width:440px;font-size:1.04rem;line-height:1.75}
+.hero-art{height:460px;background:#c7f36b;border:0;border-radius:2px;overflow:hidden}
+.hero-art:before{inset:0;background:repeating-linear-gradient(135deg,transparent 0 34px,rgba(17,20,17,.09) 35px 36px);filter:none}
+.rank-board{inset:18px;border:1px solid rgba(17,20,17,.45);padding:19px;color:#111411}
+.rank-board-top,.rank-board-bottom{font-size:.6rem;letter-spacing:.16em}
+.rank-board-main small{color:#394238;font-size:.66rem}
+.rank-board-main strong{color:#111411;font-size:clamp(7.5rem,15vw,12.5rem);letter-spacing:-.14em}
+.rank-board-main strong span{color:#f0f2e9}
+.rank-stripe{background:#111411;height:8px;width:78%;margin:20px 0}
+.rank-board-main b{font-size:.76rem;letter-spacing:.2em;color:#111411}
+.hero-index{color:#111411;right:4px;font-size:4rem}
+.hero-index span{color:#111411}
+.btn{border-radius:2px;box-shadow:none!important;text-transform:uppercase;font-size:.73rem;letter-spacing:.08em;padding:15px 19px}
+.btn-primary{background:#c7f36b;color:#111411}
+.btn-primary:hover:not(:disabled){background:#d8ff88}
+.btn-secondary{background:transparent;border:1px solid #596354;color:#f0f2e9}
+.trust-row{color:#9ba697;font-size:.68rem;letter-spacing:.04em}
+.service-section{padding:42px 0 105px}
+.section-heading h2,.steps-section h2,.pricing-info h2,.bonus-panel h2{font-size:clamp(2.4rem,4.5vw,3.8rem);letter-spacing:-.085em;text-transform:uppercase}
+.section-heading>p{color:#a3ad9e}
+.service-grid{gap:14px}
+.service-card{min-height:330px;padding:27px;background:#1a201a;border:1px solid #394238;border-radius:2px;box-shadow:none}
+.service-card:hover{transform:translateY(-4px);border-color:#c7f36b}
+.service-drops{background:#c7f36b;border-color:#c7f36b;color:#111411}
+.service-tag{color:#c7f36b;font-size:.64rem;letter-spacing:.18em}
+.service-drops .service-tag,.service-drops .service-arrow,.service-drops .service-link b{color:#111411}
+.service-arrow,.service-link b{color:#c7f36b}
+.service-symbol{font-size:5.2rem;color:#c7f36b;margin:36px 0 8px;line-height:.9}
+.service-drops .service-symbol{color:#111411}
+.service-card h3{font-size:2rem;letter-spacing:-.08em;text-transform:uppercase}
+.service-card p{color:#aeb8a9;line-height:1.7}
+.service-drops p{color:#343d30}
+.service-link{color:#f0f2e9;text-transform:uppercase;font-size:.72rem;letter-spacing:.08em}
+.service-drops .service-link{color:#111411}
+.steps-section{background:#1a201a;color:#f0f2e9;padding:88px 0}
+.steps-section .eyebrow{color:#c7f36b}
+.steps article{border-color:#485344}
+.steps article>span{color:#c7f36b}
+.steps h3{text-transform:uppercase;letter-spacing:-.04em}
+.steps p{color:#a3ad9e}
+.footer{border-color:#394238}
+.footer>div{color:#a3ad9e}
+.footer>div b{color:#f0f2e9}
+.footer small{color:#798474}
+.page-hero{padding:82px 0 44px}
+.page-hero h1,.checkout-wrap h1{font-size:clamp(3.2rem,7vw,5.8rem);line-height:.94;letter-spacing:-.09em;text-transform:uppercase}
+.page-hero>p:last-child{color:#a3ad9e;max-width:560px;line-height:1.75}
+.pack-grid{gap:10px}
+.pack-card,.calculator-card,.price-card,.bonus-panel{background:#1a201a;border:1px solid #394238;border-radius:2px;box-shadow:none}
+.pack-card{min-height:250px;padding:22px 18px}
+.pack-card.featured{background:#c7f36b;border-color:#c7f36b;color:#111411}
+.pack-label,.price-card .eyebrow{color:#c7f36b}
+.pack-card.featured .pack-label{color:#303b28}
+.pack-qty{font-size:2.8rem;letter-spacing:-.09em}
+.pack-unit{color:#a3ad9e}
+.pack-card.featured .pack-unit{color:#343d30}
+.pack-price{font-size:1.55rem}
+.pack-card .btn-secondary{border-color:#596354}
+.pack-card.featured .btn-primary{background:#111411;color:#f0f2e9}
+.bonus-panel{background:#202820;padding:32px;margin-bottom:82px}
+.bonus-panel p:not(.eyebrow){color:#a3ad9e}
+.bonus-panel li{background:#111711;border:1px solid #394238;border-radius:2px}
+.bonus-panel li:before{color:#c7f36b}
+.calculator-layout{gap:14px}
+.calculator-card,.price-card{padding:28px}
+.calc-head h2,.calculator-card h2{font-size:1.7rem;letter-spacing:-.06em;text-transform:uppercase}
+.live-pill{border-radius:2px;color:#c1cabb;border-color:#485344}
+.live-pill i{background:#c7f36b}
+.rank-panel{background:#111711;border:1px solid #394238;border-radius:2px}
+.target-panel{border-color:#c7f36b}
+.rank-panel label,.order-form label{color:#c2cbbd}
+.rank-panel select,.order-form input,.order-form select,.order-form textarea{background:#111411;color:#f0f2e9;border:1px solid #465141;border-radius:2px}
+.rank-panel select:focus,.order-form input:focus,.order-form select:focus,.order-form textarea:focus{border-color:#c7f36b;box-shadow:0 0 0 2px rgba(199,243,107,.13)}
+.calc-footnote{background:#222a22;border:1px solid #394238;border-radius:2px;color:#b1bbaa}
+.price-card{border-top:3px solid #c7f36b}
+.price-value,.cart-total b{color:#c7f36b}
+.price-line{color:#a3ad9e}
+.price-line b{color:#f0f2e9}
+.reward-confirm{background:#111711;border:1px solid #394238;border-radius:2px}
+.reward-confirm strong{color:#dbe2d5}
+.reward-confirm small{color:#9eaa99}
+.reward-confirm input{accent-color:#c7f36b}
+.text-link{color:#c7f36b}
+.order-form button:disabled{opacity:.38}
+.toast{border-radius:2px;background:#c7f36b;color:#111411}
+.cart-controls button{border-radius:2px}
+@media(max-width:900px){
+ .hero{gap:26px}
+ .pack-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:680px){
+ .site-header{height:68px;padding:0 16px;background:#111411}
+ .hero{grid-template-columns:1fr;min-height:0;padding-block:42px 55px;gap:28px}
+ .hero h1{font-size:clamp(3.45rem,14vw,5rem)}
+ .hero-art{height:315px;grid-row:auto}
+ .rank-board{inset:13px;padding:13px}
+ .rank-board-main strong{font-size:8rem}
+ .hero-index{font-size:2.8rem}
+ .nav{background:#1a201a;border-color:#394238}
+ .service-section{padding:28px 0 68px}
+ .service-card{min-height:285px;padding:23px}
+ .steps-section{padding:60px 0}
+ .page-hero{padding:58px 0 32px}
+ .page-hero h1,.checkout-wrap h1{font-size:clamp(3.15rem,13vw,4.7rem)}
+ .pack-grid{grid-template-columns:repeat(2,1fr);gap:9px}
+ .pack-card{padding:17px 13px;min-height:220px}
+ .pack-qty{font-size:2.35rem}
+ .bonus-panel{padding:22px;margin-bottom:55px}
+ .calculator-card,.price-card{padding:20px}
+ .calculator-layout{grid-template-columns:1fr;padding-bottom:55px}
+ .price-card{position:static}
+ .rank-columns{grid-template-columns:1fr}
+ .calc-head{align-items:flex-start;flex-direction:column}
+ .checkout-wrap{padding:55px 0}
+ .footer{gap:17px}
+}
+@media(max-width:380px){
+ .pack-grid{grid-template-columns:1fr}
+ .hero-actions .btn{width:100%}
+ .bonus-panel ul{grid-template-columns:1fr}
+}
