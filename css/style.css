@@ -71,3 +71,84 @@ body{background:var(--bg);background-image:none}
  .float-top{top:10px;right:8px}.float-bottom{bottom:9px;left:8px}
  .nav{background:#191e24;border-color:#343c45}
 }
+
+
+/* SHYN / visual system 02 — editorial performance club */
+:root{--bg:#f1f0e9;--panel:#fffefa;--panel2:#e7e6de;--line:#d6d5cc;--text:#17191d;--muted:#656a70;--blue:#2547f5;--cyan:#d7ff3f;--violet:#2547f5;--font:"DM Sans",sans-serif;--display:"Space Grotesk",sans-serif;--radius:4px}
+body{background:#f1f0e9;color:#17191d;background-image:none}
+.site-header{height:76px;background:#f1f0e9;border-bottom:1px solid #c9c8bf;backdrop-filter:none}
+.brand{font-size:1.45rem;letter-spacing:-.08em}.brand-mark{width:34px;height:34px;border-radius:2px;background:#2547f5;color:#fff;font-size:1.1rem}.brand-muted{color:#2547f5}
+.nav a{color:#656a70;font-weight:600}.nav a.active,.nav a:hover{color:#17191d}
+.header-cta{border:0;border-radius:2px;background:#d7ff3f;color:#17191d;padding:12px 16px}.header-cta span{color:#17191d}
+.eyebrow{color:#2547f5;letter-spacing:.13em}.pulse{background:#2547f5;box-shadow:none}
+.hero{min-height:600px;padding-block:64px;grid-template-columns:1.02fr .98fr;gap:46px}
+.hero h1{font-size:clamp(3.4rem,6.8vw,6.2rem);line-height:.96;letter-spacing:-.09em}
+.hero h1 span,.page-hero h1 span,.checkout-wrap h1 span{background:none;color:#2547f5}
+.hero-lead{color:#565c63;max-width:470px;font-size:1.04rem}
+.hero-art{height:450px;position:relative;background:#2547f5;border-radius:2px;overflow:hidden;display:block}
+.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 0 49.8%,rgba(255,255,255,.13) 50%,transparent 50.3%),repeating-linear-gradient(0deg,transparent 0 59px,rgba(255,255,255,.09) 60px);filter:none}
+.rank-board{position:absolute;inset:22px;border:1px solid rgba(255,255,255,.42);display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:white}
+.rank-board-top,.rank-board-bottom{display:flex;justify-content:space-between;gap:8px;font-size:.62rem;font-weight:700;letter-spacing:.12em}
+.rank-board-main{position:relative;padding-left:9px}
+.rank-board-main small{display:block;font-size:.68rem;letter-spacing:.2em;color:#d7ff3f;font-weight:700}
+.rank-board-main strong{display:block;font:700 clamp(7rem,15vw,12rem)/.82 var(--display);letter-spacing:-.12em;color:#fff}
+.rank-board-main strong span{color:#d7ff3f;font-size:.6em;vertical-align:top}
+.rank-stripe{height:9px;width:75%;background:#d7ff3f;margin:18px 0}
+.rank-board-main b{font:700 .8rem/1.3 var(--display);letter-spacing:.18em}
+.hero-index{position:absolute;right:9px;bottom:0;transform:translateX(42%);font:700 4.5rem/.8 var(--display);color:#d7ff3f;writing-mode:vertical-rl;letter-spacing:-.1em}
+.hero-index span{font-size:.8rem;letter-spacing:0;margin-top:8px}
+.btn{border-radius:2px;box-shadow:none!important;text-transform:uppercase;font-size:.76rem;letter-spacing:.04em}
+.btn-primary{background:#2547f5;color:white}.btn-primary:hover:not(:disabled){background:#1736db}
+.btn-secondary{background:transparent;border:1px solid #9c9d99;color:#17191d}
+.trust-row{color:#656a70;font-size:.7rem;gap:12px 20px}
+.service-section{padding:42px 0 100px}
+.section-heading h2,.steps-section h2,.pricing-info h2,.bonus-panel h2{font-size:clamp(2.2rem,4vw,3.3rem);letter-spacing:-.08em}
+.section-heading>p{color:#656a70}
+.service-grid{gap:12px}
+.service-card{border-radius:2px;min-height:320px;padding:27px;background:#fffefa;border:1px solid #d6d5cc;box-shadow:none}
+.service-card:hover{transform:translateY(-3px);border-color:#2547f5}
+.service-drops{background:#d7ff3f;border-color:#d7ff3f}
+.service-tag{color:#2547f5}.service-arrow{color:#2547f5}
+.service-symbol{font-size:5rem;color:#2547f5;margin:34px 0 8px}
+.service-card h3{font-size:1.9rem;letter-spacing:-.07em}
+.service-card p{color:#565c63}.service-link{color:#17191d}.service-link b{color:#2547f5}
+.steps-section{background:#17191d;color:#f1f0e9;padding:82px 0}
+.steps-section .eyebrow{color:#d7ff3f}
+.steps article{border-color:#50545a}.steps article>span{color:#d7ff3f}.steps p{color:#b4b6b8}
+.footer{border-color:#c9c8bf}.footer>div{color:#656a70}.footer small{color:#777b80}
+.page-hero{padding:76px 0 40px}.page-hero h1{font-size:clamp(3rem,6vw,5.2rem);letter-spacing:-.085em}
+.page-hero>p:last-child{color:#656a70}
+.pack-card,.calculator-card,.price-card,.bonus-panel{background:#fffefa;border:1px solid #d6d5cc;border-radius:2px;box-shadow:none}
+.pack-card.featured{background:#d7ff3f;border-color:#d7ff3f}
+.pack-label,.price-card .eyebrow{color:#2547f5}
+.pack-card .btn-secondary{border-color:#a6a69e}
+.bonus-panel{background:#e7e6de}
+.bonus-panel li{background:#fffefa;border-radius:2px}.bonus-panel li:before{color:#2547f5}
+.calculator-card,.price-card{padding:28px}
+.rank-panel{background:#f1f0e9;border:1px solid #d6d5cc;border-radius:2px}
+.target-panel{border-color:#2547f5}
+.rank-panel label,.order-form label{color:#454a50}
+.rank-panel select,.order-form input,.order-form select,.order-form textarea{background:#fffefa;color:#17191d;border:1px solid #c9c8bf;border-radius:2px}
+.rank-panel select:focus,.order-form input:focus,.order-form select:focus,.order-form textarea:focus{border-color:#2547f5;box-shadow:0 0 0 2px rgba(37,71,245,.12)}
+.calc-footnote{background:#f1f0e9;border:1px solid #d6d5cc;border-radius:2px;color:#565c63}
+.live-pill{border-radius:2px;color:#565c63}.live-pill i{background:#2547f5}
+.price-card{border-top:4px solid #2547f5}.price-value,.cart-total b{color:#2547f5}
+.price-line{color:#656a70}.price-line b{color:#17191d}
+.reward-confirm{background:#f1f0e9;border:1px solid #d6d5cc;border-radius:2px}
+.reward-confirm strong{color:#343940}.reward-confirm small{color:#656a70}.reward-confirm input{accent-color:#2547f5}
+.text-link{color:#2547f5}.toast{border-radius:2px}
+@media(max-width:680px){
+ .site-header{height:68px;background:#f1f0e9}
+ .hero{grid-template-columns:1fr;min-height:0;padding-block:38px 55px;gap:30px}
+ .hero h1{font-size:clamp(3.25rem,13vw,4.7rem)}
+ .hero-art{height:330px;grid-row:auto}
+ .rank-board{inset:14px;padding:13px}
+ .rank-board-main strong{font-size:8rem}
+ .hero-index{font-size:3rem}
+ .nav{background:#f1f0e9;border-color:#c9c8bf}
+ .service-section{padding:25px 0 65px}
+ .service-card{min-height:285px}
+ .steps-section{padding:58px 0}
+ .page-hero{padding:55px 0 30px}
+ .calculator-card,.price-card{padding:20px}
+}
