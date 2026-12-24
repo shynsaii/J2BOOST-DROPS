@@ -11,3 +11,63 @@
 @media(max-width:520px){.cart-line-managed{gap:8px}.cart-line-managed>strong{font-size:.86rem;white-space:nowrap}.cart-controls{gap:5px}}
 
 .reward-confirm{display:flex;align-items:flex-start;gap:11px;margin:18px 0 14px;padding:13px;border:1px solid rgba(151,173,221,.2);border-radius:12px;background:rgba(7,13,27,.35);cursor:pointer}.reward-confirm input{flex:0 0 auto;width:18px;height:18px;margin:2px 0 0;accent-color:#69e0df}.reward-confirm span{display:grid;gap:6px}.reward-confirm strong{font-size:.78rem;line-height:1.45;color:#bdc9df}.reward-confirm small{font-size:.7rem;line-height:1.5;color:#8f9db8}
+
+
+/* SHYN — identité visuelle esports, nette et sans effets template */
+:root{--bg:#101317;--panel:#191e24;--panel2:#202730;--line:rgba(255,255,255,.11);--text:#f4f3ef;--muted:#a3a9b0;--blue:#4d9fff;--cyan:#ff7043;--violet:#ff7043;--font:"DM Sans",sans-serif;--display:"Space Grotesk",sans-serif;--radius:12px}
+body{background:var(--bg);background-image:none}
+.site-header{background:#101317;border-bottom:1px solid #2a3037;backdrop-filter:none}
+.brand{letter-spacing:-.06em}.brand-mark{border-radius:7px;background:#ff7043;color:#151719;font-weight:800;box-shadow:none}.brand-muted{color:#ff7043}
+.eyebrow{color:#ff8058;letter-spacing:.13em}
+.hero{min-height:570px;padding-block:64px}
+.hero h1,.page-hero h1,.checkout-wrap h1{letter-spacing:-.075em}
+.hero h1 span,.page-hero h1 span,.checkout-wrap h1 span{background:none;color:#ff7043}
+.hero-art{height:410px;background:#191e24;border:1px solid #303740;border-radius:16px;overflow:hidden}
+.hero-art:before{inset:0;border-radius:0;background:linear-gradient(135deg,transparent 48%,rgba(255,112,67,.08) 48%,rgba(255,112,67,.08) 49%,transparent 49%);filter:none}
+.orbit{display:none}
+.hero-emblem{width:260px;height:260px;border-radius:12px;transform:none;background:#242b33;border:1px solid #414a55;box-shadow:none}
+.hero-emblem span{font-size:2.7rem;letter-spacing:-.07em}
+.hero-emblem strong{font-size:3.4rem;color:#ff7043}
+.hero-emblem small{color:#aeb6bf;letter-spacing:.16em}
+.float-card{background:#11161b;border:1px solid #3a434c;border-radius:9px;box-shadow:none;backdrop-filter:none}
+.float-icon{border-radius:7px;background:#ff7043;color:#151719}
+.status-dot{background:#ff7043;box-shadow:none}
+.btn{border-radius:8px;box-shadow:none!important}
+.btn-primary{background:#ff7043;color:#17191c}
+.btn-primary:hover:not(:disabled){background:#ff865f}
+.btn-secondary{background:transparent;border:1px solid #515a64}
+.header-cta{border-radius:8px;background:#ff7043;color:#17191c;border:0}
+.header-cta span{color:#17191c}
+.service-section{padding-top:48px}
+.section-heading h2,.steps-section h2,.pricing-info h2,.bonus-panel h2{letter-spacing:-.065em}
+.service-card{border-radius:12px;background:#191e24;border:1px solid #343c45;box-shadow:none}
+.service-card:hover{transform:translateY(-3px);border-color:#ff7043}
+.service-drops{background:#191e24}
+.service-symbol{color:#ff7043;opacity:.8}
+.service-tag{color:#ff9878}.service-arrow,.service-link b{color:#ff7043}
+.steps-section{background:#171c21}
+.steps article{border-color:#ff7043}
+.steps article>span{color:#ff7043}
+.pack-card,.calculator-card,.price-card,.bonus-panel{background:#191e24;border:1px solid #343c45;border-radius:12px;box-shadow:none}
+.pack-card.featured{background:#20272e;border-color:#ff7043;box-shadow:none}
+.pack-label{color:#ff8058}.pack-card .btn-primary{background:#ff7043}
+.bonus-panel li{background:#242b32;border-radius:7px}.bonus-panel li:before{color:#ff7043}
+.live-pill{border-radius:7px}.live-pill i{background:#ff7043}
+.rank-panel{background:#14191e;border-radius:9px}.target-panel{border-color:#ff7043}
+.rank-panel select,.order-form input,.order-form select,.order-form textarea{background:#11161b;border-radius:8px}
+.rank-panel select:focus,.order-form input:focus,.order-form select:focus,.order-form textarea:focus{border-color:#ff7043;box-shadow:0 0 0 2px rgba(255,112,67,.12)}
+.calc-footnote{background:#242b32;border-color:#414a53;border-radius:8px}
+.price-value,.cart-total b{color:#ff7043}
+.price-card{border-top:3px solid #ff7043}
+.reward-confirm{background:#14191e;border-radius:8px}
+.reward-confirm input{accent-color:#ff7043}
+.toast{border-radius:8px}
+.footer{border-color:#343c45}
+@media(max-width:680px){
+ .hero{padding-block:30px 35px;gap:22px}
+ .hero-art{height:260px;grid-row:auto;border-radius:12px}
+ .hero-emblem{width:180px;height:180px;border-radius:10px}
+ .hero-emblem span{font-size:2rem}.hero-emblem strong{font-size:2.5rem}
+ .float-top{top:10px;right:8px}.float-bottom{bottom:9px;left:8px}
+ .nav{background:#191e24;border-color:#343c45}
+}
