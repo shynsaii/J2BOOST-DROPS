@@ -10,7 +10,7 @@
   const KEY = 'ets-drops-cart-v1';
   const euro = n => new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(n);
   const load = () => { try { const v=JSON.parse(localStorage.getItem(KEY)||'{}'); return Object.fromEntries(Object.entries(v).filter(([k,q])=>PACKS[k]&&Number.isInteger(q)&&q>0&&q<=20)); } catch { return {}; } };
-  const save = c => localStorage.setItem(KEY,JSON.stringify(c));
+  const save = c => { try { localStorage.setItem(KEY,JSON.stringify(c)); } catch { /* stockage indisponible : panier conservé en mémoire */ } };
   let cart = load();
   const toast = msg => { const el=document.querySelector('.toast'); if(!el)return; el.textContent=msg; el.classList.add('show'); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove('show'),2200); };
   document.querySelectorAll('[data-pack]').forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.pack;cart[id]=Math.min(20,(cart[id]||0)+1);save(cart);toast('Pack ajouté au panier.');}));
@@ -22,12 +22,11 @@
     document.getElementById('cart-total').textContent=euro(total);
     const form=document.getElementById('drops-order');
     if(form) form.addEventListener('submit',e=>{
-      e.preventDefault(); if(!ids.length){toast('Ajoute au moins un pack.');return;}
+      e.preventDefault(); if(!ids.length){document.getElementById('form-feedback').textContent='Ton panier est vide. Ajoute un pack avant de continuer.';return;}
       const method=document.getElementById('contact-method').value;
       const contact=document.getElementById('contact-value').value.trim();
       if(!contact){document.getElementById('contact-value').focus();return;}
       const message=document.getElementById('customer-message').value.trim();
-      const summary=ids.map(id=>`- ${PACKS[id].qty} caisses × ${cart[id]} : ${euro(PACKS[id].price*cart[id])}`).join('%0D%0A');
       const body=encodeURIComponent('Bonjour ETS, je souhaite commander :\n'+ids.map(id=>`- ${PACKS[id].qty} caisses × ${cart[id]} : ${euro(PACKS[id].price*cart[id])}`).join('\n')+'\nTotal : '+euro(total)+'\nContact ('+method+') : '+contact+'\nMessage : '+(message||'Aucun'));
       window.location.href='mailto:evanthpro1@gmail.com?subject='+encodeURIComponent('Demande de commande ETS DROPS')+'&body='+body;
       document.getElementById('form-feedback').textContent='Ton application e-mail va s’ouvrir avec le récapitulatif. La commande reste à confirmer avec ETS.';
