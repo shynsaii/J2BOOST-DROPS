@@ -1,0 +1,23 @@
+name: Site checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, work/ets-drops-redesign]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          find js scripts -type f -name '*.js' -o -name '*.mjs' | while read file; do
+            node --check "$file"
+          done
+      - name: Check local page references
+        run: node scripts/check-site.mjs
